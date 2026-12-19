@@ -1,0 +1,19 @@
+Pulso • componentes incluídos
+
+Intel PresentMon Console 2.6.1 x64
+https://github.com/GameTechDev/PresentMon/releases/tag/v2.6.1
+Licença MIT em PresentMon-LICENSE.txt.
+
+LibreHardwareMonitorLib 0.9.6 e dependências da distribuição oficial
+https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/releases/tag/v0.9.6
+Biblioteca sem alterações. Licença MPL 2.0 em LHM-LICENSE.txt.
+Código-fonte disponível em https://github.com/LibreHardwareMonitor/LibreHardwareMonitor/tree/v0.9.6
+
+Instalador oficial PawnIO 2.2.0 sem alterações. O driver é opcional.
+https://pawnio.eu/
+https://github.com/namazso/PawnIO.Setup/releases/tag/2.2.0
+https://github.com/namazso/PawnIO
+https://github.com/namazso/PawnIO.Modules
+
+Os módulos da NVIDIA são carregados a partir do driver instalado no Windows.
+As configurações e os registros de desempenho ficam no perfil local do usuário.

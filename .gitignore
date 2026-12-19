@@ -1,0 +1,17 @@
+/Motores/
+/Fonte/LHM/
+/Fonte/.cache/
+/Fonte/bin*/
+*.exe
+*.dll
+*.pdb
+*.ico
+*.zip
+*.ini
+*.signal
+*.csv
+*.log
+*.part
+.vs/
+.vscode/
+Registros/
